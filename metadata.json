@@ -1,0 +1,10 @@
+src/
+   assets/
+   constants.tsx
+
+   src/assets/Logo.png
+{
+  "name": "LUMI",
+  "description": "Une application mobile connectée pour anticiper et réguler les surcharges émotionnelles chez les personnes autistes, alliant IA prédictive et sobriété numérique.",
+  "requestFramePermissions": []
+}
